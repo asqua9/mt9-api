@@ -1,0 +1,8 @@
+opencv-python
+numpy
+onnxruntime-gpu
+torch
+ultralytics
+fast-alpr
+PyQt6
+PyYAML

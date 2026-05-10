@@ -1,0 +1,31 @@
+recordings_path: recordings
+cameras:
+- name: Main RTSP
+  type: rtsp
+  rtsp_url: rtsp://admin:PASS@192.168.1.64:554/Streaming/Channels/101?tcp
+  ipwebcam_url: ''
+- name: Phone Cam
+  type: ipwebcam
+  rtsp_url: ''
+  ipwebcam_url: http://192.168.1.4:8080/video
+- name: deneme
+  type: ipwebcam
+  rtsp_url: ''
+  ipwebcam_url: http://192.168.1.4:8080/video
+active_camera: deneme
+confidence_threshold: 0.3
+show_fps: true
+models:
+  vehicle: models/yolov8n.pt
+  plate_detector: models/yolo-v9-t-384-license-plate-end2end
+  ocr: models/global-plates-mobile-vit-v2-model
+  onnx: models/best.onnx
+display:
+  width: 960
+  height: 540
+voting:
+  buffer_size: 15
+  min_count: 5
+  min_ratio: 0.45
+  lock_timeout: 3.0
+  min_plate_len: 4

@@ -1,0 +1,1 @@
+# Ortak widgetlar buraya yazılacak
